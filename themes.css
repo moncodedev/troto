@@ -1,0 +1,78 @@
+/* ==== TroTo color themes ====
+   default = the current fire/orange look. Switch with <html data-theme="red|green|blue|violet">.
+   Background photos in img/themes/* are quick hue-shifted PREVIEWS.
+   For the final look, regenerate them with the prompts in BACKGROUND-PROMPTS.md. */
+:root{
+  --dark-rgb:10,5,3; --dark2-rgb:20,12,8; --cheese-rgb:232,220,194;
+  --ember-rgb:224,137,58; --sauce-rgb:201,80,31; --glow-rgb:255,120,40; --glow2-rgb:190,70,20;
+  --spark1:255,170,70; --spark2:255,110,30; --ring2:#9a3412;
+  --sauce-hi:#dc5a24; --h1:#e8a04a; --h2:#cf6a22; --h3:#9a3b12; --h3b:#b44a16;
+  --em:#ff9a4d; --em2:#ffb066; --em3:#ff7a4a; --bar2:#ffb45e; --scroll:#6b2e12; --panel1:#1c110b;
+  --tex-menu:url(img/bg-menu.webp); --tex-slate:url(img/slate.png);
+}
+
+/* 0) PIZZA — colors taken from the TroTo cheese-letters shot: mozzarella cream, pepperoni red, melted-cheese gold, basil green, burnt black */
+html[data-theme=pizza]{
+  --warm:#0c0806; --dark-rgb:10,6,4; --dark2-rgb:24,13,9;
+  --cheese:#f3e7c9; --cheese-rgb:243,231,201; --smoke:#b8a894;
+  --ember:#f3e7c9; --ember-rgb:243,231,201; --sauce:#c8321f; --sauce-rgb:200,50,31; --glow-rgb:255,150,50; --glow2-rgb:200,55,25;
+  --spark1:255,205,110; --spark2:235,95,40; --ring2:#c8321f;
+  --sauce-hi:#dc4128; --h1:#fbf1d6; --h2:#f0b44a; --h3:#c8501f; --h3b:#d8601f;
+  --em:#f6dca0; --em2:#ffe3a8; --em3:#ff7a55; --bar2:#f3e7c9; --scroll:#7a2a14; --panel1:#1d100a;
+  --tex-menu:url(img/themes/pizza/bg-menu.webp); --tex-slate:url(img/themes/pizza/slate.webp);
+}
+/* 0b) CREAM — light site: cream paper background, dark-brown text, pepperoni-red buttons */
+html[data-theme=cream]{
+  --warm:#f6ecd6; --dark-rgb:246,236,214; --dark2-rgb:255,249,234;
+  --cheese:#2b1a10; --cheese-rgb:43,26,16; --smoke:#6e5a48;
+  --ember:#a85a14; --ember-rgb:181,101,29; --sauce:#c8321f; --sauce-rgb:200,50,31; --glow-rgb:240,160,70; --glow2-rgb:230,130,60;
+  --spark1:240,150,60; --spark2:200,60,30; --ring2:#8f1d12;
+  --sauce-hi:#dc4128; --h1:#d8452b; --h2:#c8321f; --h3:#8f1d12; --h3b:#a02416;
+  --em:#b5471f; --em2:#9a3a14; --em3:#c8321f; --bar2:#f0b44a; --scroll:#c9a66b; --panel1:#efe0c0;
+  --tex-menu:url(img/themes/cream/bg-menu.webp); --tex-slate:url(img/themes/cream/slate.webp);
+}
+html[data-theme=cream] #pre{--warm:#080403;--dark-rgb:8,4,3;--cheese:#e8dcc2;--cheese-rgb:232,220,194;--ember:#f0a63a;--ember-rgb:240,166,58}
+/* 1) RED — deep tomato crimson + gold */
+html[data-theme=red]{
+  --warm:#0d0506; --dark-rgb:10,3,4; --dark2-rgb:22,9,10;
+  --ember:#d9a441; --ember-rgb:217,164,65; --sauce:#b3122b; --sauce-rgb:179,18,43; --glow-rgb:230,40,55; --glow2-rgb:140,15,30;
+  --spark1:255,200,110; --spark2:230,50,60; --ring2:#8a1020;
+  --sauce-hi:#cf1a36; --h1:#f2cf7a; --h2:#d9a441; --h3:#8f6a1c; --h3b:#a87d22;
+  --em:#f2cf7a; --em2:#ffd98a; --em3:#ff6b78; --bar2:#ffd27a; --scroll:#5a1520; --panel1:#1b0c0e;
+  --tex-menu:url(img/themes/red/bg-menu.webp); --tex-slate:url(img/themes/red/slate.webp);
+}
+/* 2) GREEN — basil emerald + brass gold */
+html[data-theme=green]{
+  --warm:#050b07; --dark-rgb:3,9,5; --dark2-rgb:9,20,13;
+  --ember:#c9a24a; --ember-rgb:201,162,74; --sauce:#1f7a4a; --sauce-rgb:31,122,74; --glow-rgb:40,200,110; --glow2-rgb:15,110,60;
+  --spark1:170,255,150; --spark2:40,200,110; --ring2:#0f5a35;
+  --sauce-hi:#27965c; --h1:#e6cf8a; --h2:#c9a24a; --h3:#7d6420; --h3b:#9a7d2c;
+  --em:#7fe3a4; --em2:#a5f0c0; --em3:#5fd58f; --bar2:#9af0bd; --scroll:#154a2c; --panel1:#0c1a12;
+  --tex-menu:url(img/themes/green/bg-menu.webp); --tex-slate:url(img/themes/green/slate.webp);
+}
+/* 3) BLUE — electric neon blue + silver */
+html[data-theme=blue]{
+  --warm:#04070d; --dark-rgb:3,6,12; --dark2-rgb:10,15,26;
+  --ember:#5fa8ff; --ember-rgb:95,168,255; --sauce:#1f6bff; --sauce-rgb:31,107,255; --glow-rgb:60,140,255; --glow2-rgb:20,60,160;
+  --spark1:140,200,255; --spark2:60,130,255; --ring2:#1a3f99;
+  --sauce-hi:#3a82ff; --h1:#dbe6f5; --h2:#9fb6d6; --h3:#5f7699; --h3b:#7088ad;
+  --em:#8fc2ff; --em2:#b5d6ff; --em3:#6aa8ff; --bar2:#9fd0ff; --scroll:#1a3566; --panel1:#0b1220;
+  --cheese:#e4ebf5; --cheese-rgb:228,235,245; --smoke:#93a1b5;
+  --tex-menu:url(img/themes/blue/bg-menu.webp); --tex-slate:url(img/themes/blue/slate.webp);
+}
+/* 4) VIOLET — neon violet + magenta */
+html[data-theme=violet]{
+  --warm:#08050d; --dark-rgb:7,3,12; --dark2-rgb:17,10,26;
+  --ember:#c07bff; --ember-rgb:192,123,255; --sauce:#8a2be2; --sauce-rgb:138,43,226; --glow-rgb:190,70,255; --glow2-rgb:100,20,170;
+  --spark1:240,170,255; --spark2:200,70,255; --ring2:#5a1a99;
+  --sauce-hi:#a244f5; --h1:#ffb3e6; --h2:#e060c0; --h3:#8f2a82; --h3b:#a63a96;
+  --em:#e3a6ff; --em2:#f0c4ff; --em3:#ff7ad1; --bar2:#ffa8e6; --scroll:#3d1a66; --panel1:#150c20;
+  --smoke:#a99fb8; --cheese:#ece3f5; --cheese-rgb:236,227,245;
+  --tex-menu:url(img/themes/violet/bg-menu.webp); --tex-slate:url(img/themes/violet/slate.webp);
+}
+/* preview picker (delete themes.js + this block before launch) */
+#thm{position:fixed;z-index:99999;left:50%;bottom:14px;translate:-50% 0;display:flex;gap:8px;padding:8px 10px;border-radius:99px;background:rgba(0,0,0,.82);border:1px solid rgba(255,255,255,.18)}
+#thm button{width:26px;height:26px;border-radius:50%;border:2px solid rgba(255,255,255,.35);cursor:pointer;padding:0}
+#thm button[aria-pressed=true]{border-color:#fff;scale:1.18}
+html[data-theme=cream] .sec-bg{filter:blur(2.5px) brightness(1.06) saturate(1.05)}
+html[data-theme=cream]{--smoke:#54402f}

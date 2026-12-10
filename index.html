@@ -1,0 +1,368 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TroTo | Fresh Pizza, Baked Hot</title>
+<meta name="description" content="TroTo pizza: hand-stretched dough, ripe tomatoes and real mozzarella, baked hot and delivered to your door.">
+<script>document.documentElement.className='js is-loading'</script>
+<noscript><style>#pre{display:none!important}</style></noscript>
+<link rel="preload" as="image" href="img/hero-oven.webp" fetchpriority="high">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:ital,wght@0,600;0,800;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- PRELOADER (video) -->
+<div id="pre" role="status" aria-live="polite" aria-label="Loading TroTo">
+  <video class="pre-vid" id="preVid" muted playsinline preload="auto" poster="video/poster.jpg" aria-hidden="true" tabindex="-1">
+    <source src="video/intro.webm" type="video/webm">
+    <source src="video/intro.mp4" type="video/mp4">
+  </video>
+  <div class="pre-shade" aria-hidden="true"></div>
+  <div class="pre-core">
+    <div class="pre-bar"><i></i></div>
+  </div>
+  <button class="pre-skip" id="preSkip" type="button" aria-label="Skip intro"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l6 6-6 6M13 6l6 6-6 6"/></svg></button>
+</div>
+
+<header class="nav">
+  <a class="logo" href="#home">TroTo</a>
+  <nav aria-label="Main"><a href="#home">Home</a><a href="#about">About</a><a href="#menu">Menu</a><a href="#contact">Contact</a></nav>
+  <div class="nav-r">
+
+    <a class="btn sm" href="#menu">Order Now</a>
+  </div>
+</header>
+
+<!-- cart stays fixed on the right while the rest of the nav scrolls away with the hero -->
+<button class="cart" id="cart" aria-label="Cart">
+      <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/><path d="M2 3h3l2.7 12.2a1 1 0 0 0 1 .8h8.6a1 1 0 0 0 1-.8L20 7H6"/></svg>
+      <span id="count" hidden>0</span>
+    </button>
+
+<section class="home" id="home">
+  <!-- IMAGE SLOT: img/hero-oven.webp (the wood-fired oven pepperoni pizza picture) -->
+  <img class="home-bg" src="img/hero-oven.webp" alt="" fetchpriority="high" onerror="this.remove()">
+  <div class="home-in">
+    <p class="eyebrow">TroTo Pizza &middot; Baked hot, delivered fast</p>
+    <h1>Hot from the oven,<em>straight to your door.</em></h1>
+    <p class="lead">Fresh hand-stretched dough, ripe tomatoes and real mozzarella, baked in a roaring hot oven and delivered while it&rsquo;s still bubbling.</p>
+    <a class="btn" href="#menu">Explore Menu</a>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <!-- IMAGE SLOT (blurred background): img/bg-oven.webp -->
+  <img class="sec-bg" src="img/bg-oven.webp" alt="" loading="lazy" onerror="this.remove()">
+  <div class="about-t">
+    <h2>About TroTo</h2>
+    <p>TroTo is built around a simple idea: great pizza needs very few things, done very well. Our dough is made fresh and stretched by hand, our sauce comes from ripe tomatoes with basil and olive oil, and every pizza is topped to order.</p>
+    <p>Then it goes into a blazing-hot oven until the crust blisters and the cheese bubbles. From our kitchen to your door, it arrives the way a pizza should: hot, golden and impossible to resist.</p>
+    <a class="btn ghost-btn" href="#menu">See the menu</a>
+  </div>
+  <!-- IMAGE SLOT: img/about-dough.webp (the hand kneading dough picture) -->
+  <figure class="about-img"><img src="img/about-dough.webp" alt="Hands kneading pizza dough on a floured counter" loading="lazy" onerror="this.remove()"></figure>
+</section>
+
+<section class="about craft" id="craft">
+  <!-- IMAGE SLOT (blurred background): img/bg-flour.webp -->
+  <img class="sec-bg" src="img/bg-flour.webp" alt="" loading="lazy" onerror="this.remove()">
+  <!-- IMAGE SLOT: img/sign-marble.webp (the TROTO sign on the marble counter) -->
+  <figure class="about-img"><img src="img/sign-marble.webp" alt="TroTo sign on a floured marble counter next to a fresh pizza" loading="lazy" onerror="this.remove()"></figure>
+  <div class="about-t">
+    <h2>Fire, Flour &amp; Time</h2>
+    <p>Every TroTo pizza starts the same way: flour, water, salt and patience. We let the dough rest, stretch it by hand and bake it fast in a fierce oven for a blistered, chewy crust.</p>
+    <p>Pick your size, add your favorite toppings and we&rsquo;ll have it at your door while it&rsquo;s still sizzling.</p>
+    <a class="btn" href="#menu">Order Now</a>
+  </div>
+</section>
+
+<section class="anatomy" id="anatomy" aria-label="What goes into a TroTo pizza">
+  <div class="an-stick">
+    <img class="an-bg" src="img/bg-volcanic.webp" alt="" aria-hidden="true" loading="lazy" draggable="false" onerror="this.remove()">
+    <div class="an-shade" aria-hidden="true"></div>
+    <div class="an-glow" aria-hidden="true"></div>
+    <div class="an-intro"><span class="eyebrow">The anatomy of a TroTo</span><h2>Five layers.<br><em>Zero shortcuts.</em></h2><p>Keep scrolling and watch a pizza come apart.</p></div>
+    <div class="an-stage">
+      <img class="an-hero" src="img/an-hero.webp" alt="A freshly baked, steaming pepperoni pizza with basil" draggable="false">
+      <img class="an-l" style="left:-1.60%;top:70.62%;width:102.50%;--d:-0.2978;z-index:1" src="img/an-base-s.webp" alt="" draggable="false">
+      <img class="an-l" style="left:-0.62%;top:55.49%;width:101.06%;--d:-0.1719;z-index:2" src="img/an-sauce-s.webp" alt="" draggable="false">
+      <img class="an-l" style="left:1.52%;top:38.59%;width:97.78%;--d:-0.0742;z-index:3" src="img/an-cheese-s.webp" alt="" draggable="false">
+      <img class="an-l" style="left:0.09%;top:21.12%;width:99.83%;--d:0.1031;z-index:4" src="img/an-pepperoni-s.webp" alt="" draggable="false">
+      <img class="an-l" style="left:-1.60%;top:1.57%;width:102.22%;--d:0.2660;z-index:5" src="img/an-crust-s.webp" alt="" draggable="false">
+      <img class="an-leaves" style="left:7.31%;top:25.39%;width:86.45%" src="img/an-leaves.webp" alt="" draggable="false">
+    </div>
+    <div class="an-co l" style="--y:17.6%;--t:0.4"><span class="n">01</span><h3>Blistered, wood-fired crust</h3><p>Hand-stretched dough that puffs, chars and crackles in the heat of the oven.</p></div>
+    <div class="an-co r" style="--y:37.1%;--t:0.5"><span class="n">02</span><h3>Crisp-edged pepperoni</h3><p>It cups and curls as it bakes, with just a little chili heat.</p></div>
+    <div class="an-co l" style="--y:57.7%;--t:0.6"><span class="n">03</span><h3>Real mozzarella</h3><p>Melted until golden, stretchy and bubbling, all the way to the edge.</p></div>
+    <div class="an-co r" style="--y:70.3%;--t:0.7"><span class="n">04</span><h3>Ripe tomato sauce</h3><p>San Marzano tomatoes with fresh basil, spread thin so it never goes soggy.</p></div>
+    <div class="an-co l" style="--y:86.1%;--t:0.8"><span class="n">05</span><h3>Hand-stretched base</h3><p>Thin in the middle, airy at the rim, and baked fresh when you order.</p></div>
+    <div class="an-hint" aria-hidden="true"><i></i></div>
+  </div>
+</section>
+
+<section class="menu" id="menu">
+  <canvas class="embers" id="embers" aria-hidden="true"></canvas>
+  <div class="top">
+    <div class="info">
+      <p id="desc"></p>
+      <button class="ghost" id="tbtn" aria-expanded="false">+ Add toppings</button>
+      <div class="tops" id="tops" hidden></div>
+    </div>
+    <div class="head">
+      <p class="kicker">Discover the taste of</p>
+      <h2 id="name">Margherita</h2>
+      <div class="sizes" role="radiogroup" aria-label="Size">
+        <button role="radio" aria-checked="false" data-s="S" aria-label="Small">S</button>
+        <button role="radio" aria-checked="true" data-s="M" aria-label="Medium">M</button>
+        <button role="radio" aria-checked="false" data-s="L" aria-label="Large">L</button>
+      </div>
+    </div>
+    <div class="buy">
+      <p class="price"><small>EGP</small> <b id="price">120</b></p>
+      <button class="add" id="add">Add to Cart</button>
+      <p class="note">Delivered hot to your door</p>
+    </div>
+  </div>
+
+  <div class="pz" id="pz">
+    <div class="orbit" aria-hidden="true"></div>
+    <svg class="ring" viewBox="0 0 1000 1000" aria-hidden="true">
+      <defs>
+        <filter id="rough" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency=".02 .03" numOctaves="3" seed="4"/><feDisplacementMap in="SourceGraphic" scale="26"/></filter>
+        <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e0893a"/><stop offset="1" stop-color="#9a3412"/></linearGradient>
+      </defs>
+      <g filter="url(#rough)" fill="none" stroke="url(#g)" stroke-linecap="round">
+        <circle cx="500" cy="500" r="478" stroke-width="22" stroke-dasharray="2860 143"/>
+        <circle cx="500" cy="500" r="455" stroke-width="7" stroke-dasharray="1400 1458" stroke-dashoffset="-600" opacity=".7"/>
+      </g>
+    </svg>
+    <div class="pings" id="pings" aria-hidden="true"></div>
+    <img class="base" src="img/plate-base.webp" alt="" aria-hidden="true">
+    <div class="swap" id="swap"><img class="mk" id="pimg" src="img/pizza-margherita.webp" alt="Margherita pizza" width="900" height="900"></div>
+  </div>
+
+</section>
+
+<section class="all" id="all">
+  <div class="all-head">
+    <p class="kick">Hand-stretched &middot; Fire-baked</p>
+    <h2>Our Menu</h2>
+    <div class="tabs" role="tablist" aria-label="Menu categories">
+      <button role="tab" aria-selected="true" data-c="pizza">Pizza</button>
+      <button role="tab" aria-selected="false" data-c="drinks">Drinks</button>
+      <button role="tab" aria-selected="false" data-c="sides">Sides</button>
+      <button role="tab" aria-selected="false" data-c="desserts">Desserts</button>
+    </div>
+  </div>
+  <div class="cards" id="cards"></div>
+</section>
+
+<section class="about visit" id="contact">
+  <!-- IMAGE SLOT (blurred background): img/bg-restaurant.webp -->
+  <img class="sec-bg" src="img/bg-restaurant.webp" alt="" loading="lazy" onerror="this.remove()">
+  <div class="about-t">
+    <h2>Visit TroTo</h2>
+    <p>Step inside and you&rsquo;ll find a warm, low-lit dining room built around a blazing wood-fired oven, dark marble counters and touches of copper. Grab a seat by the fire and watch your pizza go in raw and come out blistered, or take it home piping hot.</p>
+    <ul class="info-list">
+      <li><span>Phone</span><a href="tel:+201000000000">+20 100 000 0000</a></li>
+      <li><span>Address</span><a href="https://www.google.com/maps/search/?api=1&amp;query=TroTo+Pizza" target="_blank" rel="noopener">12 Example Street, Your City</a></li>
+      <li><span>Hours</span><b>Daily, 12:00 PM to 12:00 AM</b></li>
+    </ul>
+    <a class="btn ghost-btn" href="tel:+201000000000">Call Us</a>
+  </div>
+  <!-- IMAGE SLOT: img/restaurant.webp (the restaurant interior picture) -->
+  <figure class="about-img"><img src="img/restaurant.png" alt="Inside TroTo: the wood-fired oven and marble counter" loading="lazy" onerror="this.remove()"></figure>
+</section>
+
+<div class="finale">
+<!-- background: img/bg-restaurant.webp (swap for any restaurant photo) -->
+<img class="finale-bg" src="img/bg-restaurant.webp" alt="" loading="lazy" onerror="this.remove()">
+<section class="closing">
+  <h2>Hungry yet?</h2>
+  <p>Fresh out of the oven and on its way to you.</p>
+  <a class="btn" href="#menu">Order Now</a>
+</section>
+
+<section class="stats" id="stats" aria-label="TroTo in numbers">
+  <ul class="stats-grid">
+    <li class="st" tabindex="0">
+      <span class="st-ic"><svg viewBox="0 0 48 48" width="42" height="42" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 14c11-6 25-6 36 0L25 43c-.5.9-1.5.9-2 0z"/><path d="M10 20c9-4 19-4 28 0"/><circle cx="21" cy="25" r="2"/><circle cx="27" cy="31" r="2"/></svg></span>
+      <b class="st-n" data-to="50000" data-suf="+">0</b><span class="st-l">Pizzas Baked</span>
+    </li>
+    <li class="st" tabindex="0">
+      <span class="st-ic"><svg viewBox="0 0 48 48" width="42" height="42" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 4c2 8 10 11 10 22a10 10 0 0 1-20 0c0-4 2-6 4-8 0 4 2 6 4 6 0-8-2-12 2-20z"/></svg></span>
+      <b class="st-n" data-to="12" data-suf="">0</b><span class="st-l">Signature Pizzas</span>
+    </li>
+    <li class="st" tabindex="0">
+      <span class="st-ic"><svg viewBox="0 0 48 48" width="42" height="42" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="24" cy="24" r="17"/><path d="M16 28c2 4 5 6 8 6s6-2 8-6z"/><path d="M18 19v2M30 19v2"/></svg></span>
+      <b class="st-n" data-to="10567" data-suf="">0</b><span class="st-l">Happy Customers</span>
+    </li>
+    <li class="st" tabindex="0">
+      <span class="st-ic"><svg viewBox="0 0 48 48" width="42" height="42" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 30c-5-1-8-5-6-9 1-3 4-4 7-3 0-5 5-8 9-8s9 3 9 8c3-1 6 0 7 3 2 4-1 8-6 9"/><path d="M14 30v10h20V30"/><path d="M14 36h20"/></svg></span>
+      <b class="st-n" data-to="30" data-suf="">0</b><span class="st-l">Team Members</span>
+    </li>
+  </ul>
+</section>
+</div>
+
+<footer id="footer">
+  <div class="f-grid">
+    <div class="f-brand">
+      <a class="logo" href="#home">TroTo</a>
+      <p>Fresh pizza, baked hot. Hand-stretched dough, ripe tomatoes and real mozzarella, from our oven to your door.</p>
+      <div class="f-soc" aria-label="Social links">
+        <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".6" fill="currentColor"/></svg></a>
+        <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z"/></svg></a>
+        <a href="#" aria-label="TikTok"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5"/><path d="M14 3c.3 2.5 2 4.2 5 4.5"/></svg></a>
+        <a href="https://wa.me/201000000000" aria-label="WhatsApp" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21l1.6-4.8A8.5 8.5 0 1 1 8 19.5z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1-1.5-2-1-.8.8c-.8-.4-1.6-1.2-2-2l.8-.8-1-2z"/></svg></a>
+      </div>
+    </div>
+    <nav aria-label="Footer"><h4>Explore</h4><a href="#home">Home</a><a href="#about">About</a><a href="#menu">Menu</a><a href="#contact">Contact</a></nav>
+    <div class="f-info">
+      <h4>Contact</h4>
+      <a href="tel:+201000000000"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>+20 100 000 0000</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=TroTo+Pizza" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6 7-11a7 7 0 0 0-14 0c0 5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>12 Example Street, Your City</a>
+      <span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Daily, 12:00 PM to 12:00 AM</span>
+    </div>
+  </div>
+  <p class="copy">&copy; 2026 TroTo. All rights reserved.</p>
+</footer>
+
+<div class="scrim" id="scrim"></div>
+<div class="cart-stage" id="stage" aria-hidden="true"><div class="cart-art"></div></div>
+
+<aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="dTitle" aria-hidden="true">
+  <button class="dx" id="dClose" aria-label="Close">&times;</button>
+
+  <div class="dview" id="vCart">
+    <h2 id="dTitle">Your Order</h2>
+    <div class="cart-art cart-art-m"></div>
+    <ul class="lines" id="lines"></ul>
+    <p class="empty" id="empty">Your cart is empty. Pick a pizza from the menu.</p>
+    <div class="sum" id="sum">
+      <div class="sum-row">
+        <span class="lbl">Total Price:</span>
+        <input id="code" type="text" placeholder="Enter an offer code" autocomplete="off" aria-label="Offer code">
+        <strong id="total">EGP 0</strong>
+      </div>
+      <p class="msg" id="codeMsg" role="status"></p>
+    </div>
+    <div class="btns">
+      <button class="b-ghost" id="oneClick">1-Click Order</button>
+      <button class="b-main" id="goCheckout">Checkout <span aria-hidden="true">&rarr;</span></button>
+    </div>
+  </div>
+
+  <form class="dview" id="vCheck" novalidate hidden>
+    <h2>Checkout</h2>
+    <h3>Contact Details</h3>
+    <label class="fld"><span>Your name</span><input id="fName" type="text" autocomplete="name"></label>
+    <label class="fld"><span>Your phone number</span><input id="fPhone" type="tel" autocomplete="tel" inputmode="tel"></label>
+    <h3>Delivery / Pick Up</h3>
+    <div class="seg" role="radiogroup" aria-label="Delivery or pick up">
+      <button type="button" role="radio" aria-checked="true" data-m="delivery">Delivery</button>
+      <button type="button" role="radio" aria-checked="false" data-m="pickup">Pick Up</button>
+    </div>
+    <label class="fld" id="addrWrap"><span>Enter your full address</span><input id="fAddr" type="text" autocomplete="street-address"></label>
+    <p class="msg err" id="fErr" role="alert"></p>
+    <div class="ck-sum"><span>Total</span><strong id="ckTotal">EGP 0</strong></div>
+    <div class="btns">
+      <button type="button" class="b-ghost" id="backCart">&larr; Back</button>
+      <button type="submit" class="b-main">Place Order</button>
+    </div>
+  </form>
+
+  <div class="dview" id="vDone" hidden>
+    <h2>Thank you!</h2>
+    <p class="done-t" id="doneT"></p>
+    <pre class="done-s" id="doneS"></pre>
+    <p class="msg" id="demoNote"></p>
+    <div class="btns"><button class="b-main" id="doneBtn">Back to menu</button></div>
+  </div>
+</aside>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mName" aria-hidden="true">
+  <div class="m-box">
+    <button class="dx" id="mClose" aria-label="Close">&times;</button>
+    <div class="m-pic"><img id="mImg" alt="" width="600" height="600"></div>
+    <div class="m-info">
+      <h2 id="mName"></h2>
+      <p id="mDesc"></p>
+      <h3>Ingredients</h3>
+      <ul class="m-ing" id="mIng"></ul>
+      <div class="m-sizes" id="mSizes" role="radiogroup" aria-label="Size">
+        <button type="button" role="radio" data-s="S" aria-checked="false">S</button>
+        <button type="button" role="radio" data-s="M" aria-checked="true">M</button>
+        <button type="button" role="radio" data-s="L" aria-checked="false">L</button>
+      </div>
+      <h3>Extras</h3>
+      <div class="m-tops" id="mTops" role="group" aria-label="Extras"></div>
+      <div class="m-buy">
+        <div class="qty" aria-label="Quantity"><button type="button" id="mMinus" aria-label="Less">&minus;</button><b id="mQty">1</b><button type="button" id="mPlus" aria-label="More">+</button></div>
+        <p class="m-price" id="mPrice"></p>
+        <button class="b-main" id="mAdd">+ Add to Cart</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+/* Video preloader: plays the intro, tracks real loading, then reveals the site when BOTH are done */
+(()=>{
+  const pre=document.getElementById('pre'); if(!pre) return;
+  const root=document.documentElement, vid=document.getElementById('preVid'), skip=document.getElementById('preSkip');
+  const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const cn=navigator.connection||{}, lite=cn.saveData||/(^|-)2g$/.test(cn.effectiveType||'');
+  const MAX=14000, FALLBACK=3200, t0=performance.now();
+  // 1) real assets
+  const urls=['hero-oven','plate-base','pizza-margherita','pizza-pepperoni','pizza-quattro','pizza-supreme','pizza-bbq','pizza-mushroom','an-hero'].map(n=>`img/${n}.webp`);
+  let loaded=0; const total=urls.length+1;
+  const tick=()=>{loaded++};
+  urls.forEach(u=>{const i=new Image();i.onload=i.onerror=tick;i.src=u;});
+  (document.fonts?document.fonts.ready:Promise.resolve()).then(tick,tick);
+  // 2) video (with fallbacks)
+  let useVid=!!vid && !rm && !lite, ended=false, playing=false, tFall=null;
+  const toFallback=()=>{ if(!useVid) return; useVid=false; try{vid.pause()}catch(e){} vid.remove(); pre.classList.add('novid'); tFall=performance.now(); };
+  if(useVid){
+    vid.addEventListener('playing',()=>{playing=true});
+    vid.addEventListener('ended',()=>{ended=true});
+    vid.addEventListener('error',toFallback,true);
+    vid.querySelectorAll('source').forEach(s=>s.addEventListener('error',()=>{ if(vid.networkState===3) toFallback() }));
+    const RATE=1.75;   // intro speed: 1 = normal, 2 = twice as fast
+    vid.defaultPlaybackRate=RATE; vid.playbackRate=RATE;
+    vid.addEventListener('loadedmetadata',()=>{vid.playbackRate=RATE});
+    vid.addEventListener('playing',()=>{if(vid.playbackRate!==RATE)vid.playbackRate=RATE});
+    const p=vid.play(); if(p&&p.catch) p.catch(toFallback);
+    setTimeout(()=>{ if(useVid&&!playing) toFallback() },4500);
+  } else { pre.classList.add('novid'); tFall=performance.now(); if(vid) vid.remove(); }
+  let shown=0, finished=false;
+  function finish(){
+    if(finished) return; finished=true;
+    pre.classList.add('done'); root.classList.remove('is-loading');
+    const gone=()=>{pre.remove();window.dispatchEvent(new Event('preloaded'))};
+    rm?gone():setTimeout(gone,1600);
+  }
+  skip.addEventListener('click',()=>{ ended=true; if(vid) try{vid.pause()}catch(e){} finish() });
+  (function loop(now){
+    if(finished) return;
+    const real=loaded/total;
+    let vf;
+    if(useVid) vf=ended?1:(vid.duration?vid.currentTime/vid.duration:0);
+    else vf=Math.min(1,(now-(tFall||t0))/(rm?600:FALLBACK));
+    const target=Math.min(real,vf)*100;
+    shown+=(target-shown)*.14; if(target-shown<.2) shown=target;
+    pre.style.setProperty('--p',shown.toFixed(1));
+    const videoDone=useVid?ended:vf>=1;
+    if((videoDone&&real>=1&&shown>=99.5)||now-t0>MAX){
+      pre.style.setProperty('--p',100); setTimeout(finish,300); return;
+    }
+    requestAnimationFrame(loop);
+  })(t0);
+})();
+</script>
+<script src="script.js"></script>
+</body>
+</html>
